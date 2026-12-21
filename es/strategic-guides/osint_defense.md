@@ -66,6 +66,8 @@ Cada corredor de datos tiene un proceso de exclusión (opt-out). La mayoría req
 
 **Recurso a nivel nacional (EE. UU.):** Privacy Rights Clearinghouse mantiene una guía completa de exclusión en privacyrights.org/data-broker-opt-out.
 
+**Flujo local gratuito:** [F*ck Data Brokers](https://databrokers.dev/) es una herramienta con licencia MIT que prepara localmente solicitudes de eliminación para registros públicos y puede enviarlas desde su propio buzón. No busca en los sitios de los corredores ni demuestra la eliminación; revise los destinatarios y los campos, y después verifique los resultados. Su sitio también ofrece un servicio gestionado de pago opcional.
+
 ### 2.2 Servicios de Exclusión Automatizados
 
 Si no puede completar las exclusiones manuales, los servicios automatizados lo hacen por usted (con eliminación recurrente a medida que los datos reaparecen):
