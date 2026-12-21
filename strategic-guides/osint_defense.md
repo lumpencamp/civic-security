@@ -66,6 +66,8 @@ Each data broker has an opt-out process. Most require:
 
 **Nationwide resource:** The Privacy Rights Clearinghouse maintains a comprehensive opt-out guide at privacyrights.org/data-broker-opt-out.
 
+**Free local workflow:** [F*ck Data Brokers](https://databrokers.dev/) is an MIT-licensed tool that prepares public-registry removal requests locally and can send them through your own mailbox. It does not search broker sites or prove deletion; review recipients and fields, then verify outcomes. Its site also offers an optional paid managed service.
+
 ### 2.2 Automated Opt-Out Services
 
 If you cannot complete manual opt-outs, automated services do it for you (with recurring removal as data reappears):
